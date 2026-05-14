@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430">
+<rect width="100%" height="100%" fill="white"/>
+<text x="380.0" y="28.0" font-family="Arial" font-size="18" text-anchor="middle">Layer-wise KV Budget</text>
+<line x1="70" y1="370" x2="735" y2="370" stroke="#444"/>
+<line x1="70" y1="55" x2="70" y2="370" stroke="#444"/>
+<text x="18.0" y="215.0" font-family="Arial" font-size="12" text-anchor="middle">Kept KV tokens</text>
+<polyline points="70.0,212.5 203.0,212.5 336.0,212.5 469.0,212.5 602.0,212.5 735.0,212.5" fill="none" stroke="#2f6fed" stroke-width="2"/>
+<circle cx="70.0" cy="212.5" r="3" fill="#2f6fed"/>
+<circle cx="203.0" cy="212.5" r="3" fill="#2f6fed"/>
+<circle cx="336.0" cy="212.5" r="3" fill="#2f6fed"/>
+<circle cx="469.0" cy="212.5" r="3" fill="#2f6fed"/>
+<circle cx="602.0" cy="212.5" r="3" fill="#2f6fed"/>
+<circle cx="735.0" cy="212.5" r="3" fill="#2f6fed"/>
+<rect x="570" y="55" width="12" height="12" fill="#2f6fed"/>
+<text x="587.0" y="66.0" font-family="Arial" font-size="12" text-anchor="start">uniform</text>
+<polyline points="70.0,55.0 203.0,118.3 336.0,181.5 469.0,243.5 602.0,306.7 735.0,370.0" fill="none" stroke="#d94b4b" stroke-width="2"/>
+<circle cx="70.0" cy="55.0" r="3" fill="#d94b4b"/>
+<circle cx="203.0" cy="118.3" r="3" fill="#d94b4b"/>
+<circle cx="336.0" cy="181.5" r="3" fill="#d94b4b"/>
+<circle cx="469.0" cy="243.5" r="3" fill="#d94b4b"/>
+<circle cx="602.0" cy="306.7" r="3" fill="#d94b4b"/>
+<circle cx="735.0" cy="370.0" r="3" fill="#d94b4b"/>
+<rect x="570" y="75" width="12" height="12" fill="#d94b4b"/>
+<text x="587.0" y="86.0" font-family="Arial" font-size="12" text-anchor="start">pyramid</text>
+<polyline points="70.0,89.9 203.0,56.3 336.0,153.1 469.0,280.9 602.0,342.9 735.0,351.9" fill="none" stroke="#2a9d66" stroke-width="2"/>
+<circle cx="70.0" cy="89.9" r="3" fill="#2a9d66"/>
+<circle cx="203.0" cy="56.3" r="3" fill="#2a9d66"/>
+<circle cx="336.0" cy="153.1" r="3" fill="#2a9d66"/>
+<circle cx="469.0" cy="280.9" r="3" fill="#2a9d66"/>
+<circle cx="602.0" cy="342.9" r="3" fill="#2a9d66"/>
+<circle cx="735.0" cy="351.9" r="3" fill="#2a9d66"/>
+<rect x="570" y="95" width="12" height="12" fill="#2a9d66"/>
+<text x="587.0" y="106.0" font-family="Arial" font-size="12" text-anchor="start">entropy</text>
+<polyline points="70.0,71.8 203.0,87.3 336.0,167.3 469.0,262.8 602.0,324.8 735.0,361.0" fill="none" stroke="#a45cc4" stroke-width="2"/>
+<circle cx="70.0" cy="71.8" r="3" fill="#a45cc4"/>
+<circle cx="203.0" cy="87.3" r="3" fill="#a45cc4"/>
+<circle cx="336.0" cy="167.3" r="3" fill="#a45cc4"/>
+<circle cx="469.0" cy="262.8" r="3" fill="#a45cc4"/>
+<circle cx="602.0" cy="324.8" r="3" fill="#a45cc4"/>
+<circle cx="735.0" cy="361.0" r="3" fill="#a45cc4"/>
+<rect x="570" y="115" width="12" height="12" fill="#a45cc4"/>
+<text x="587.0" y="126.0" font-family="Arial" font-size="12" text-anchor="start">pyramid_entropy</text>
+<text x="70.0" y="390.0" font-family="Arial" font-size="11" text-anchor="middle">0</text>
+<text x="203.0" y="390.0" font-family="Arial" font-size="11" text-anchor="middle">1</text>
+<text x="336.0" y="390.0" font-family="Arial" font-size="11" text-anchor="middle">2</text>
+<text x="469.0" y="390.0" font-family="Arial" font-size="11" text-anchor="middle">3</text>
+<text x="602.0" y="390.0" font-family="Arial" font-size="11" text-anchor="middle">4</text>
+<text x="735.0" y="390.0" font-family="Arial" font-size="11" text-anchor="middle">5</text>
+</svg>

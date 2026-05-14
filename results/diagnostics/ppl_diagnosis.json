@@ -1,0 +1,92 @@
+[
+  {
+    "sample_index": 0,
+    "prompt_tokens": 128,
+    "eval_tokens": 32,
+    "direct_nll": 4.181517601013184,
+    "cache_nll": 4.181623935699463,
+    "abs_nll_diff": 0.00010633468627929688,
+    "direct_ppl": 65.46512780963518,
+    "cache_ppl": 65.47208939358542
+  },
+  {
+    "sample_index": 0,
+    "prompt_tokens": 512,
+    "eval_tokens": 32,
+    "direct_nll": 3.961331367492676,
+    "cache_nll": 3.9614384174346924,
+    "abs_nll_diff": 0.00010704994201660156,
+    "direct_ppl": 52.527212439598145,
+    "cache_ppl": 52.532835775627625
+  },
+  {
+    "sample_index": 0,
+    "prompt_tokens": 1024,
+    "eval_tokens": 32,
+    "direct_nll": 3.3652446269989014,
+    "cache_nll": 3.365368366241455,
+    "abs_nll_diff": 0.00012373924255371094,
+    "direct_ppl": 28.94057607945725,
+    "cache_ppl": 28.9441573859899
+  },
+  {
+    "sample_index": 1,
+    "prompt_tokens": 128,
+    "eval_tokens": 32,
+    "direct_nll": 4.126829624176025,
+    "cache_nll": 4.1268181800842285,
+    "abs_nll_diff": 1.1444091796875e-05,
+    "direct_ppl": 61.981107705080234,
+    "cache_ppl": 61.98039839165271
+  },
+  {
+    "sample_index": 1,
+    "prompt_tokens": 512,
+    "eval_tokens": 32,
+    "direct_nll": 4.446499347686768,
+    "cache_nll": 4.446456432342529,
+    "abs_nll_diff": 4.291534423828125e-05,
+    "direct_ppl": 85.3277178914664,
+    "cache_ppl": 85.32405610165408
+  },
+  {
+    "sample_index": 1,
+    "prompt_tokens": 1024,
+    "eval_tokens": 32,
+    "direct_nll": 5.105075359344482,
+    "cache_nll": 5.104915142059326,
+    "abs_nll_diff": 0.00016021728515625,
+    "direct_ppl": 164.85649354082736,
+    "cache_ppl": 164.83008279677722
+  },
+  {
+    "sample_index": 2,
+    "prompt_tokens": 128,
+    "eval_tokens": 32,
+    "direct_nll": 2.3789641857147217,
+    "cache_nll": 2.3789379596710205,
+    "abs_nll_diff": 2.6226043701171875e-05,
+    "direct_ppl": 10.793716785543788,
+    "cache_ppl": 10.793433712767628
+  },
+  {
+    "sample_index": 2,
+    "prompt_tokens": 512,
+    "eval_tokens": 32,
+    "direct_nll": 3.246216297149658,
+    "cache_nll": 3.246110677719116,
+    "abs_nll_diff": 0.00010561943054199219,
+    "direct_ppl": 25.692941314422367,
+    "cache_ppl": 25.690227783895086
+  },
+  {
+    "sample_index": 2,
+    "prompt_tokens": 1024,
+    "eval_tokens": 32,
+    "direct_nll": 4.125512599945068,
+    "cache_nll": 4.12563943862915,
+    "abs_nll_diff": 0.00012683868408203125,
+    "direct_ppl": 61.89953081553281,
+    "cache_ppl": 61.90738256850923
+  }
+]

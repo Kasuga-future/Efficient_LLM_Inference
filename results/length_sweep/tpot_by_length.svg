@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430">
+<rect width="100%" height="100%" fill="white"/>
+<text x="380.0" y="28.0" font-family="Arial" font-size="18" text-anchor="middle">TPOT by Prompt Length</text>
+<line x1="70" y1="370" x2="735" y2="370" stroke="#444"/>
+<line x1="70" y1="55" x2="70" y2="370" stroke="#444"/>
+<text x="18.0" y="215.0" font-family="Arial" font-size="12" text-anchor="middle">seconds/token</text>
+<polyline points="70.0,250.0 402.5,286.0 735.0,149.7" fill="none" stroke="#2f6fed" stroke-width="2"/>
+<circle cx="70.0" cy="250.0" r="3" fill="#2f6fed"/>
+<circle cx="402.5" cy="286.0" r="3" fill="#2f6fed"/>
+<circle cx="735.0" cy="149.7" r="3" fill="#2f6fed"/>
+<rect x="570" y="55" width="12" height="12" fill="#2f6fed"/>
+<text x="587.0" y="66.0" font-family="Arial" font-size="12" text-anchor="start">full</text>
+<polyline points="70.0,286.0 402.5,154.8 735.0,185.8" fill="none" stroke="#d94b4b" stroke-width="2"/>
+<circle cx="70.0" cy="286.0" r="3" fill="#d94b4b"/>
+<circle cx="402.5" cy="154.8" r="3" fill="#d94b4b"/>
+<circle cx="735.0" cy="185.8" r="3" fill="#d94b4b"/>
+<rect x="570" y="75" width="12" height="12" fill="#d94b4b"/>
+<text x="587.0" y="86.0" font-family="Arial" font-size="12" text-anchor="start">streaming_llm</text>
+<polyline points="70.0,288.2 402.5,249.8 735.0,243.0" fill="none" stroke="#2a9d66" stroke-width="2"/>
+<circle cx="70.0" cy="288.2" r="3" fill="#2a9d66"/>
+<circle cx="402.5" cy="249.8" r="3" fill="#2a9d66"/>
+<circle cx="735.0" cy="243.0" r="3" fill="#2a9d66"/>
+<rect x="570" y="95" width="12" height="12" fill="#2a9d66"/>
+<text x="587.0" y="106.0" font-family="Arial" font-size="12" text-anchor="start">snapkv</text>
+<polyline points="70.0,370.0 402.5,296.3 735.0,199.2" fill="none" stroke="#a45cc4" stroke-width="2"/>
+<circle cx="70.0" cy="370.0" r="3" fill="#a45cc4"/>
+<circle cx="402.5" cy="296.3" r="3" fill="#a45cc4"/>
+<circle cx="735.0" cy="199.2" r="3" fill="#a45cc4"/>
+<rect x="570" y="115" width="12" height="12" fill="#a45cc4"/>
+<text x="587.0" y="126.0" font-family="Arial" font-size="12" text-anchor="start">uniform_budget</text>
+<polyline points="70.0,161.2 402.5,232.1 735.0,180.9" fill="none" stroke="#d28a1e" stroke-width="2"/>
+<circle cx="70.0" cy="161.2" r="3" fill="#d28a1e"/>
+<circle cx="402.5" cy="232.1" r="3" fill="#d28a1e"/>
+<circle cx="735.0" cy="180.9" r="3" fill="#d28a1e"/>
+<rect x="570" y="135" width="12" height="12" fill="#d28a1e"/>
+<text x="587.0" y="146.0" font-family="Arial" font-size="12" text-anchor="start">pyramidkv</text>
+<polyline points="70.0,156.7 402.5,199.4 735.0,102.2" fill="none" stroke="#2f6fed" stroke-width="2"/>
+<circle cx="70.0" cy="156.7" r="3" fill="#2f6fed"/>
+<circle cx="402.5" cy="199.4" r="3" fill="#2f6fed"/>
+<circle cx="735.0" cy="102.2" r="3" fill="#2f6fed"/>
+<rect x="570" y="155" width="12" height="12" fill="#2f6fed"/>
+<text x="587.0" y="166.0" font-family="Arial" font-size="12" text-anchor="start">entropy_budget</text>
+<polyline points="70.0,171.3 402.5,267.0 735.0,55.0" fill="none" stroke="#d94b4b" stroke-width="2"/>
+<circle cx="70.0" cy="171.3" r="3" fill="#d94b4b"/>
+<circle cx="402.5" cy="267.0" r="3" fill="#d94b4b"/>
+<circle cx="735.0" cy="55.0" r="3" fill="#d94b4b"/>
+<rect x="570" y="175" width="12" height="12" fill="#d94b4b"/>
+<text x="587.0" y="186.0" font-family="Arial" font-size="12" text-anchor="start">pyramid_entropy</text>
+<text x="70.0" y="390.0" font-family="Arial" font-size="11" text-anchor="middle">128</text>
+<text x="402.5" y="390.0" font-family="Arial" font-size="11" text-anchor="middle">512</text>
+<text x="735.0" y="390.0" font-family="Arial" font-size="11" text-anchor="middle">1024</text>
+</svg>

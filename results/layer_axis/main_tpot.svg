@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="430" viewBox="0 0 820 430">
+<rect width="100%" height="100%" fill="white"/>
+<text x="410.0" y="28.0" font-family="Arial" font-size="18" text-anchor="middle">Layer-axis TPOT</text>
+<line x1="75" y1="335" x2="795" y2="335" stroke="#444"/>
+<line x1="75" y1="55" x2="75" y2="335" stroke="#444"/>
+<text x="18.0" y="215.0" font-family="Arial" font-size="12" text-anchor="middle">seconds/token</text>
+<rect x="100.2" y="73.7" width="93.6" height="261.3" fill="#2f6fed"/>
+<text x="147.0" y="68.7" font-family="Arial" font-size="10" text-anchor="middle">0.0056</text>
+<text x="147.0" y="363.0" font-family="Arial" font-size="10" text-anchor="middle">full</text>
+<rect x="244.2" y="55.0" width="93.6" height="280.0" fill="#2f6fed"/>
+<text x="291.0" y="50.0" font-family="Arial" font-size="10" text-anchor="middle">0.006</text>
+<text x="291.0" y="363.0" font-family="Arial" font-size="10" text-anchor="middle">uniform_budget</text>
+<rect x="388.2" y="83.2" width="93.6" height="251.8" fill="#2f6fed"/>
+<text x="435.0" y="78.2" font-family="Arial" font-size="10" text-anchor="middle">0.0054</text>
+<text x="435.0" y="363.0" font-family="Arial" font-size="10" text-anchor="middle">pyramidkv</text>
+<rect x="532.2" y="79.9" width="93.6" height="255.1" fill="#2f6fed"/>
+<text x="579.0" y="74.9" font-family="Arial" font-size="10" text-anchor="middle">0.00547</text>
+<text x="579.0" y="363.0" font-family="Arial" font-size="10" text-anchor="middle">entropy_budget</text>
+<rect x="676.2" y="78.9" width="93.6" height="256.1" fill="#2f6fed"/>
+<text x="723.0" y="73.9" font-family="Arial" font-size="10" text-anchor="middle">0.00549</text>
+<text x="723.0" y="363.0" font-family="Arial" font-size="10" text-anchor="middle">pyramid_entropy</text>
+</svg>
